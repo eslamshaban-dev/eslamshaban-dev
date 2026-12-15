@@ -48,12 +48,12 @@ I started as a graphic designer, and I still care about every pixel, spacing, ty
 
 ### What I work with
 
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=FF6A1A)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css&logoColor=FF6A1A)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FF6A1A)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FF6A1A)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FF6A1A)
-![VS Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=vscodium&logoColor=FF6A1A)
+![HTML5](https://img.shields.io/badge/HTML5-1A1A1C?style=for-the-badge&logo=html5&logoColor=FF6A1A)
+![CSS3](https://img.shields.io/badge/CSS3-1A1A1C?style=for-the-badge&logo=css&logoColor=FF6A1A)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1A1C?style=for-the-badge&logo=javascript&logoColor=FF6A1A)
+![Git](https://img.shields.io/badge/Git-1A1A1C?style=for-the-badge&logo=git&logoColor=FF6A1A)
+![GitHub](https://img.shields.io/badge/GitHub-1A1A1C?style=for-the-badge&logo=github&logoColor=FF6A1A)
+![VS Code](https://img.shields.io/badge/VS_Code-1A1A1C?style=for-the-badge&logo=vscodium&logoColor=FF6A1A)
 
 **Design tools:** Photoshop · Illustrator
 
@@ -73,6 +73,6 @@ Next.js     ○────────
 
 ### Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF6A1A?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/eslamshaban-dev)
-[![X](https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=FF6A1A)](https://x.com/eslam_shabandev)
-[![Instagram](https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=FF6A1A)](https://www.instagram.com/eslam.shaban.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1A1C?style=for-the-badge&logo=linkedin&logoColor=FF6A1A)](https://www.linkedin.com/in/eslamshaban-dev)
+[![X](https://img.shields.io/badge/X-1A1A1C?style=for-the-badge&logo=x&logoColor=FF6A1A)](https://x.com/eslam_shabandev)
+[![Instagram](https://img.shields.io/badge/Instagram-1A1A1C?style=for-the-badge&logo=instagram&logoColor=FF6A1A)](https://www.instagram.com/eslam.shaban.dev)
