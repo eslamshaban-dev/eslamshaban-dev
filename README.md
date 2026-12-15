@@ -1,4 +1,4 @@
-<img src="./hero.png" alt="Pixel portrait of Eslam Shaban. Front-end developer with a designer's eye, Cairo, Egypt." width="100%" />
+<img src="./header.png" alt="Eslam. Front-End Developer with a designer's eye." width="100%" />
 
 ## Hi, I'm Eslam
 
