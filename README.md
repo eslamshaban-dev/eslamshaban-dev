@@ -73,6 +73,6 @@ Next.js     ○────────
 
 ### Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1A1C?style=for-the-badge&logo=linkedin&logoColor=FF6A1A)](https://www.linkedin.com/in/eslamshaban-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1A1C?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY2QTFBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMi41IiB5PSIyLjUiIHdpZHRoPSIxOSIgaGVpZ2h0PSIxOSIgcng9IjQiLz48cGF0aCBkPSJNNy41IDEwLjV2NiIvPjxwYXRoIGQ9Ik0xMS41IDE2LjV2LTYiLz48cGF0aCBkPSJNMTEuNSAxMy4yYzAtMS42IDEuMS0yLjcgMi42LTIuN3MyLjQgMS4xIDIuNCAyLjd2My4zIi8+PGNpcmNsZSBjeD0iNy41IiBjeT0iNy40IiByPSIwLjYiIGZpbGw9IiNGRjZBMUEiLz48L3N2Zz4K)](https://www.linkedin.com/in/eslamshaban-dev)
 [![X](https://img.shields.io/badge/X-1A1A1C?style=for-the-badge&logo=x&logoColor=FF6A1A)](https://x.com/eslam_shabandev)
 [![Instagram](https://img.shields.io/badge/Instagram-1A1A1C?style=for-the-badge&logo=instagram&logoColor=FF6A1A)](https://www.instagram.com/eslam.shaban.dev)
