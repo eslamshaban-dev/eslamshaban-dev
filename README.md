@@ -1,4 +1,4 @@
-<img src="./header-center.png" alt="Eslam. Front-End Developer with a designer's eye." width="100%" />
+<img src="./header-center.png" alt="Built to respond. Designed to the pixel." width="100%" />
 
 ## Hi, I'm Eslam
 
